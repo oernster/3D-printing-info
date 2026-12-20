@@ -252,7 +252,8 @@ a.chip-link:hover { border-color: var(--accent); color: var(--text); }
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
 .project { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
 .project-media { display: block; overflow: hidden; aspect-ratio: 16 / 9; border-bottom: 1px solid var(--border); background: var(--surface-2); }
-.project-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+/* A screenshot taller than 16:9 loses its foot rather than its top, where a window's title and toolbar sit. */
+.project-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.3s ease; }
 .project:hover .project-media img { transform: scale(1.03); }
 .project-body { display: flex; flex: 1; flex-direction: column; padding: 20px 22px 22px; }
 .project-body h3 { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; }
