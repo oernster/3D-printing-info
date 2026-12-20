@@ -592,7 +592,6 @@ PRINTERS = Section(
                 Figure("printers/my-printers-images/QidiQ1Pro.jpg", "The Qidi Q1 Pro"),
             ),
             files=(
-                FileRef(f"{_QIDI}qidq1pro-os.tar.gz", "Q1 Pro operating system tarball"),
                 FileRef(f"{_QIDI}updated-configs/gcode_macro.cfg", "Updated gcode_macro.cfg"),
                 FileRef(f"{_QIDI}updated-configs/timelapse.cfg", "Updated timelapse.cfg"),
             ),
@@ -628,7 +627,6 @@ PRINTERS = Section(
             ),
             group="Qidi Q1 Pro",
             source=f"{_QIDI}qidi-emmc-clone/README.md",
-            files=(FileRef(f"{_QIDI}qidi-emmc-clone/qidibackup.7z", "Cloned eMMC backup"),),
             covers=(f"{_QIDI}qidi-emmc-clone/.gitattributes",),
         ),
         Page(
@@ -943,7 +941,7 @@ PROJECTS_SECTION = Section(
             slug="projects/index",
             title="Related projects",
             summary=(
-                "3D-Printer-Launcher for Klipper temperature dashboards and "
+                "PrintNexus for Klipper temperature dashboards and "
                 "PrinterShameBot for tormenting your friends' prints on Discord."
             ),
             kind="projects",
@@ -953,7 +951,7 @@ PROJECTS_SECTION = Section(
 
 PROJECTS = (
     Project(
-        name="3D-Printer-Launcher",
+        name="PrintNexus",
         tagline="One window for your Klipper temperature dashboards",
         body=(
             "A small Windows launcher that starts your Qidi and Voron temperature "
@@ -961,11 +959,11 @@ PROJECTS = (
             "logs and per-printer config. The dashboards drop straight into OBS "
             "Studio as Browser Source overlays."
         ),
-        site="https://ernster.dev/3D-Printer-Launcher/",
-        repo="https://github.com/oernster/3D-Printer-Launcher",
+        site="https://ernster.dev/PrintNexus/",
+        repo="https://github.com/oernster/PrintNexus",
         icon="launcher-icon.png",
-        image="https://ernster.dev/3D-Printer-Launcher/screenshot-launcher.png",
-        image_alt="The 3D-Printer-Launcher window listing temperature dashboards",
+        image="https://ernster.dev/PrintNexus/screenshot-launcher.png",
+        image_alt="The PrintNexus window listing temperature dashboards",
     ),
     Project(
         name="PrinterShameBot",
